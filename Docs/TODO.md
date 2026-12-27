@@ -1,6 +1,6 @@
 # foodismymuse.com — ToDo
 
-One-off items waiting to be placed into the roadmap. The consulting pages' open items are in `Docs/roadmaps/consulting-roadmap.md`.
+One-off items waiting to be placed into the roadmap. The consulting pages' open items are in `Docs/roadmaps/consulting-roadmap.md`; the marketing refresh and Scenario Lab items are in `Docs/roadmaps/marketing-refresh-roadmap.md`.
 
 - [ ] Optional: Rob's own photos (grow room, racks, kitchen) to replace any placeholder imagery
 - [ ] Rob confirms every [✓ verify] fact on the Mission note

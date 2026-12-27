@@ -51,85 +51,22 @@ A sub-roadmap of `Docs/ROADMAP.md` (Phase 6). foodismymuse.com becomes the marke
 ### C5 — Checks and launch
 - [ ] Accessibility pass against style sheet section 9 (AA contrast, 360 px, keyboard, alt text). The 360 px pass is done (2026-10-20): every route checked, no sideways scroll; contrast, keyboard and alt text remain.
 - [x] `pnpm typecheck`, `pnpm lint`, `pnpm build` pass; every route prerenders static (2026-10-19, eight routes).
-- [ ] Rob reviews on `pnpm dev` (port 3001). Commit, push and deploy on his say-so.
+- [x] Reviewed and pushed (2026-10-20).
 
-## Open (2026-10-20)
-- [x] The photo for the operating history band: `public/images/consulting/history/rob-with-client.webp`, from Rob's `library/photos/work/rob-meeting_client_mock_1.jpeg` (2026-10-20).
+## Open (checked 2026-12-27)
 - [ ] The About page's Cotyledon paragraph: it is the Mission note's text; drop it from About or give About its own version. Rob's first-person writing, not redrafted.
-- [x] The booking link: Rob's Cal.com event, set as the default in `src/config/site.ts` (2026-10-20).
 - [ ] A monogram or mark for the favicon and social avatar; the Ember OS ones until then.
 - [ ] Work page images, when Rob wants them back (originals in `library/photos/work/`).
 - [ ] One or two Texas referral partners (attorney or CPA) for formation and licensing.
 
-## Update 1 — Offer structure for first-year operators (2026-10-19)
+## Direction (agreed with Rob, 2026-10-19; built the same day)
 
-### Direction (agreed with Rob)
-- **Primary client:** an owner whose food business is already formed and open, in its first one to two years, and struggling: busy but not making money, real food and labor cost unknown, stuck working in the business every day, staff turnover, prices that are a guess. Restaurants, commissary-kitchen businesses, caterers, bakers, ghost kitchens and CPG founders. Usually strong on the food or the product, missing the business systems.
-- **Secondary client:** pre-opening founders. Kept open, but not what the home page leads with.
-- **Texas formation and compliance is referred out.** Entity formation, sales tax and state permits, local health permits and liquor licensing go to a Texas attorney or CPA. Building the business itself (systems, chart of accounts, costing, budget, staffing, SOPs) is Rob's.
-- **What sets Rob apart is integration:** every department's systems built with the accounting wired in, so the owner knows what everything costs and how long it takes. That is the headline idea, not the list of areas.
-- **Model:** stages decide what the work is; cadence decides the price. The four former services (setup, costing and accounting, operations and SOPs, production and scale) become the areas covered inside every offer, not separately priced products.
-
-### The offers
-
-| # | Offer | Role | Form | Price slot |
-|---|---|---|---|---|
-| 01 | Business Diagnostic | Entry offer, the headline | Fixed fee, short fixed scope, written report with real costs and ranked fixes. Fee can be credited toward a retainer (Rob to decide). | [Fixed fee $___] |
-| 02 | Stabilize | Core business, first-year operators | Monthly retainer at two cadences: monthly advisory or weekly embedded (the benchmark is Ronin Group's monthly and weekly retainer tiers). Three-month minimum, billed monthly in advance. | [From $___ a month] |
-| 03 | Build | Secondary: pre-opening | Fixed-fee project. Formation and licensing through a Texas attorney or CPA. | [Project fee $___] |
-| 04 | Scale | Secondary: growth | Project or retainer: production, wholesale and CPG pricing, co-packing, second unit or commissary. Growth strategy sits here, built on the numbers. | [Project or retainer, from $___] |
-
-### Page outline
-**Home (`/`)**, top to bottom:
-1. Hero, speaking to the struggling owner (headline updated; Rob's intro line still his slot).
-2. **New: "Sound familiar?"** A short band of four to six symptoms the owner recognizes. Needs a new component. The copy is Rob's.
-3. **New: the Diagnostic** as its own feature block: what it is, what you get, the fee slot and Book a call. Needs a new component.
-4. **New: "How it works"**: Diagnostic, then Stabilize, with the Build and Scale paths noted. Three or four steps. Needs a new component.
-5. Work with Rob Bogatin: his description, and the four offer cards (existing component, cards updated).
-6. Operating history (unchanged).
-7. Tool Kit teaser. Decide whether Ember OS is included in a retainer or sold separately before saying so on the page.
-8. Closing CTA.
-
-The "For owners of" audience strip stays between the hero and the next section. It can merge into the symptoms band if that reads better.
-
-**Services (`/services`)**: the head, one section per offer (updated), then **new: "What every engagement covers"**, a band naming the four areas (setup, costing and accounting, operations and SOPs, production) with one line each. Needs a new component.
-
-### Done in this update (Cowork, 2026-10-19; text only, no components changed)
-- [x] Home hero: eyebrow "Costing · Accounting · Operations · Production"; headline "Your food business is open. Now make it pay."; secondary button "See how it works". The headline is a working line; Rob may rewrite it.
-- [x] Audience strip label: "Built for" → "For owners of".
-- [x] Rob's section eyebrow: "Services" → "Work with", above the heading "Rob Bogatin".
-- [x] The four cards are now the offers: 01 Business Diagnostic, 02 Stabilize, 03 Build, 04 Scale, each with a one-line description and its own price slot. Slugs changed to `#diagnostic`, `#stabilize`, `#build`, `#scale`.
-- [x] `/services`: headline "Start with a diagnostic. Stay for the systems."; "What is included" filled for all four offers; the Diagnostic's outcome written; the other three outcomes left as Rob's slots. Metadata description updated.
-- [x] Decks `content/consulting-home.md` and `content/services.md` mirror `src/content/consulting-home.ts` and `src/content/services.ts`. `tsc --noEmit` passes.
-
-### Open: build (Claude Code)
-- [x] U1.1 "Sound familiar?" symptoms band on Home (`Symptoms.tsx`, paper with ledger rules; the direction's symptoms as working lines).
-- [x] U1.2 Diagnostic feature block on Home (`DiagnosticBlock.tsx`, cream band; "What you get" is the offer's included list in the ledger look).
-- [x] U1.3 "How it works" steps on Home (`HowItWorks.tsx`: a call, the Diagnostic, Stabilize, Build or Scale; working copy).
-- [x] U1.4 "What every engagement covers" band on `/services` (`Coverage.tsx`, cream band, four tiles).
-- [x] U1.5 Home reordered to the outline above; the owners strip stays between the hero and the symptoms.
-- [x] U1.6 Style sheet §6.11–6.14 added, 6.5 renamed to offer cards, §5 band order updated.
-
-### Rob's decisions from Update 1
-Carried into Update 2 below; the software question is answered there (included while a retainer is active).
-
-## Update 2 — Whole systems, software and terms (brief from Cowork, 2026-10-19)
-
-### Direction
-- The headline idea is whole-systems consulting: every department's systems built with the accounting wired in, so the owner knows what everything costs and how long it takes. Food cost and production, labor and staffing, cash flow and forecasts, and sustainability are connected lines on one ledger. "Whole systems" is the term (vocabulary rule in `Docs/CLAUDE.md`).
-- Software and subscribers: retainers (Stabilize, Business Launch, Scale) run three months minimum; month one onboards the business onto Muse Kitchen and CompTable; both subscriptions are included while the retainer is active; the engagement ends with the owner running the business on their own system. The Diagnostic and single projects are consulting only. Outside an engagement, subscriptions are at regular rates; after one, a monthly check-in retainer carries an active-client discount. Data export on leaving is fine print in the terms. Cotyledon does not appear on the consulting pages; CompTable copy never advises.
-
-### Done (Cowork, text): Build renamed Business Launch (`#launch`); the Tool Kit teaser body for Muse Kitchen and CompTable; `/services` metadata; decks mirrored.
-
-### Done (Claude Code, 2026-10-19)
-- [x] U2.1 Symptoms and their heading are Rob's slots (the agreed direction stays as prompts inside the brackets).
-- [x] U2.2 `WholeSystems.tsx`: a dark band between the symptoms and the Diagnostic; Rob's explanation as a slot, the four connected lines as a ledger.
-- [x] U2.3 "How it works" rewritten: a call, the Diagnostic (about two weeks, fixed fee), a retainer with the software included and onboarding in month one, independence with the check-in option.
-- [x] U2.4 `ToolKitTeaser.tsx` rebuilt: the approved line, the terms line, two app tiles with list price slots; the Ember badge on Muse Kitchen only; CompTable links to getcomptable.com.
-- [x] U2.5 `Terms.tsx` on `/services` after the coverage band: minimum, software included with both list price slots, month one, the end, after (check-in retainer and discount slots), outside an engagement; single projects as a note. Quality control added to the operations line.
-- [x] U2.6 Style sheet §6.7 rewritten, §6.15–6.16 added, §5 band order; `Docs/CLAUDE.md` decisions in force extended.
-
-### Open items are consolidated under "Open (2026-10-20)" above.
+- **Primary client:** an owner whose food business is already open, in its first one to two years, and struggling. **Secondary client:** pre-opening founders; kept open, not what Home leads with.
+- **Whole-systems consulting** is the headline idea: every department's systems built with the accounting wired in, so the owner knows what everything costs and how long it takes.
+- **Texas formation and compliance is referred out** to an attorney or CPA: entity formation, sales tax and permits, health permits, liquor licensing. Building the business itself is Rob's.
+- **Stages decide what the work is; cadence decides the price.** The areas (setup, costing and accounting, operations, production) are covered inside every offer. Names, scope and prices of the offers are in `src/content/services.ts`.
+- **Software and terms:** retainers run three months minimum, month one onboards the business onto Muse Kitchen and CompTable, both are included while the retainer is active, and the engagement ends with the owner running the business on their own system. The diagnostics are consulting only. Outside an engagement, subscriptions are at regular rates; after one, a monthly check-in carries an active-client discount.
+- **Cotyledon does not appear on the consulting pages; CompTable copy never advises.**
 
 ---
 

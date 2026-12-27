@@ -13,13 +13,13 @@ Build phases for foodismymuse.com. Each item is marked open [ ] or completed [x]
 - [x] Platform copy, module map accurate to both apps (draft)
 - [x] Mission copy, Rob's first-person note (draft)
 - [x] Portal card copy (Muse Kitchen, Cotyledon) on the home page (draft)
-- [ ] Rob edits; copy locked
+- [x] Rob edits; live 2026-10-03. Later copy changes are in Phases 6 and 7.
 
 ## Phase 2 — Design
 - [x] Design tokens (`design/tokens.css`, Tailwind 4 theme)
 - [x] Home page preview (the Next.js app itself, `pnpm dev` on port 3001; the static HTML previews were skipped in favour of the real pages)
 - [x] Platform and Mission previews (same)
-- [ ] Rob reviews; look locked
+- [x] Rob reviews; live 2026-10-03. The consulting look replaced it in Phase 6.
 
 ## Phase 3 — Components and pages
 - [x] Brand assets copied to `public/brand/`
@@ -59,6 +59,10 @@ Home, a Services polish, the Muse Kitchen and CompTable pages brought up to what
 - [x] Services polish
 - [x] CompTable page and the closing band
 - [x] Muse Kitchen welcome page (Muse Kitchen repo)
+- [x] Scenario Lab as its own offer and the wider Deep Dive Diagnostic, live 2026-12-27
+- [ ] The Texas 2027 line on Home, off until the reports are on getcomptable.com
+- [ ] CompTable page: whether it is cut down (Rob)
+- [ ] New app screenshots (Rob takes them)
 
 ---
 
@@ -107,3 +111,4 @@ Home, a Services polish, the Muse Kitchen and CompTable pages brought up to what
 - **2026-12-27**: Per Rob: Scenario Lab as its own offer and the wider Deep Dive ("starting at $2,500") planned in `Docs/roadmaps/marketing-refresh-roadmap.md`, section 5. No `src/` changes.
 - **2026-12-27**: Per Rob: section 5 of the marketing refresh is one build alongside CompTable Phase 8, with instructions for Claude Code. Copy for the remaining pages drafted in the second tab of the copy doc. No `src/` changes.
 - **2026-12-27**: Per Rob (copy approved): section 5 of the marketing refresh built. Services gains the Scenario Lab section at `/services#scenario-lab` (new `components/consulting/ScenarioLab.tsx`, logo in `public/brand/comptable/`, by quote, unnumbered after 05), the wider Deep Dive Diagnostic ("Starting at $2,500", Scenario Lab as its linked add-on) and the remote line in the header. Home: pain point 04 links to Scenario Lab, and the CompTable tile introduces it under its logo; the Texas 2027 line is built and switched off (`TEXAS_PAGE_LIVE`) until its page on getcomptable.com is live. Ember OS: Scenario Lab in the CompTable card. "Comparisons open as local groups form." follows every Local Pulse description. Per Rob, the Deep Dive reads "starting at $2,500" in How it works step 2 and the Services table; Scenario Lab stays out of the table and the terms. The CompTable page's own copy is unchanged. Typecheck, lint and build pass; viewed at 1280 and 360 px.
+- **2026-12-27**: The Scenario Lab section, the Deep Dive change and the lines around them were pushed (`d3d2794`) and are live. The same day the roadmaps were tidied: finished drafts and build instructions removed from `marketing-refresh-roadmap.md` and `consulting-roadmap.md` (they are in git history), open items brought up to date. No `src/` changes.
