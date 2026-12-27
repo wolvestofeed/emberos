@@ -34,7 +34,7 @@ export const APPS: Record<AppKey, AppEntry> = {
     url: MUSE_URL,
     signInLabel: 'Sign in to Muse Kitchen',
     audience: 'Restaurant and Batch Kitchen Modes',
-    runs: 'Sustainable food business management, with Local Pulse peer-to-peer intelligence.',
+    runs: 'Sustainable food business management, with Local Pulse peer-to-peer intelligence. Comparisons open as local groups form.',
   },
   comptable: {
     key: 'comptable',
@@ -42,7 +42,7 @@ export const APPS: Record<AppKey, AppEntry> = {
     url: COMPTABLE_SIGN_IN,
     signInLabel: 'Sign in to CompTable',
     audience: 'Hospitality wages & benefits',
-    runs: 'Compensation modeling, payroll cost, take-home pay and labor compliance, with Local Pulse peer-to-peer intelligence.',
+    runs: 'Compensation modeling, payroll cost, take-home pay and labor compliance, with Local Pulse peer-to-peer intelligence. Comparisons open as local groups form.',
   },
   cotyledon: {
     key: 'cotyledon',

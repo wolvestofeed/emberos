@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { TextLink } from '@/components/consulting/Buttons';
 
 export interface ToolKitApp {
@@ -12,6 +13,8 @@ export interface ToolKitApp {
   href?: string;
   /** A second link under the price, e.g. CompTable's Live Demo (2026-11-18). */
   extra?: { label: string; href: string };
+  /** A service built on the app, under its own logo: Scenario Lab on the CompTable tile (2026-12-27). */
+  service?: { name: string; line: string; href: string; logo: { src: string; alt: string; width: number; height: number } };
 }
 
 export interface ToolKitTeaserContent {
@@ -22,6 +25,8 @@ export interface ToolKitTeaserContent {
   body: string;
   apps: ToolKitApp[];
   link: { label: string; href: string };
+  /** One line under the section, with a link. */
+  note?: { text: string; link: { label: string; href: string } };
 }
 
 /** Muse Kitchen: the square icon and MUSE KITCHEN in the kit's Cormorant small caps, the logo's deep green. */
@@ -53,7 +58,7 @@ function CompTableTitle() {
  * titled with its own mark and brand type, then its line and price.
  */
 export function ToolKitTeaser({ content }: { content: ToolKitTeaserContent }) {
-  const { eyebrow, heading, lead, body, apps, link } = content;
+  const { eyebrow, heading, lead, body, apps, link, note } = content;
   return (
     <section aria-labelledby="toolkit-heading" className="bg-cream"><div className="container-wide flex flex-wrap items-center gap-10 py-16 sm:gap-14 sm:py-[88px]">
       <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-3.5">
@@ -91,9 +96,28 @@ export function ToolKitTeaser({ content }: { content: ToolKitTeaserContent }) {
                 {app.extra.label}
               </a>
             ) : null}
+            {app.service ? (
+              <div className="mt-1 flex flex-col gap-3 border-t border-cream-deep pt-4">
+                <Image src={app.service.logo.src} alt="" width={app.service.logo.width} height={app.service.logo.height} unoptimized className="h-12 w-auto self-start" />
+                <p className="text-[15px] leading-relaxed text-ink-soft">
+                  <Link href={app.service.href} className="font-semibold text-copper-ink underline underline-offset-4 hover:text-ink">
+                    {app.service.name}
+                  </Link>{' '}
+                  {app.service.line}
+                </p>
+              </div>
+            ) : null}
           </li>
         ))}
       </ul>
+      {note ? (
+        <p className="w-full border-t border-cream-line pt-6 text-[17px] leading-relaxed text-ink">
+          {note.text}{' '}
+          <TextLink href={note.link.href} className="text-[17px]">
+            {note.link.label}
+          </TextLink>
+        </p>
+      ) : null}
       </div>
     </section>
   );

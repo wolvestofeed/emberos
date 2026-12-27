@@ -11,7 +11,7 @@ import type { HowItWorksContent } from '@/components/consulting/HowItWorks';
 import type { WholeSystemsContent } from '@/components/consulting/WholeSystems';
 import { BOOKING_URL, BOOK_LABEL } from '@/config/site';
 import { COMPTABLE_URL } from '@/content/comptable';
-import { offer, servicesPage } from '@/content/services';
+import { SCENARIO_LAB_HREF, offer, scenarioLab, servicesPage } from '@/content/services';
 import tracedExamples from '@/content/traced-examples.generated.json';
 
 export const hero: HeroContent = {
@@ -48,7 +48,7 @@ export const symptoms: SymptomsContent = {
     'Expensive & slow startup phases',
     'Outgrowing the $150k cottage cap',
     'Rising food costs & fuel charges',
-    'Staff shortages, higher wages, retention',
+    { text: 'Staff shortages, higher wages, retention', href: SCENARIO_LAB_HREF },
     'Customers are always price sensitive',
     'Busy does not equal profitability',
     'An organics diversion plan & reporting',
@@ -91,7 +91,7 @@ export const howItWorks: HowItWorksContent = {
     { title: 'A call', body: 'Thirty minutes on where the business stands and which Diagnostic package is the right first step.' },
     {
       title: 'Basic Diagnostic or Deep Dive',
-      body: 'About two to four weeks on the business as it is, at a fixed fee. It ends in a written report: real costs and a ranked list of fixes.',
+      body: 'About two to four weeks on the business as it is. The Basic Diagnostic is a fixed fee, and the Deep Dive starts at $2,500. Either one ends in a written report: real costs and a ranked list of fixes.',
     },
     {
       title: 'A retainer, software included',
@@ -104,23 +104,33 @@ export const howItWorks: HowItWorksContent = {
   ],
 };
 
+/**
+ * The Texas line under the Tool Kit. Off until getcomptable.com/scenario-lab/texas-2027 is live and its
+ * reports can be read; then set this to true.
+ */
+const TEXAS_PAGE_LIVE = false;
+
 export const toolKit: ToolKitTeaserContent = {
   eyebrow: 'Tool Kit',
   heading: 'The software that comes with me.',
   lead: 'Every retainer engagement includes Ember OS, the unified operating system for independent food businesses: two applications, set up and taught by the person who built them.',
   body: 'Both are included while a retainer is active. Rob sets the business up on both, trains the staff who use them, and keeps working weekly or monthly until the owner runs the business without him.',
   apps: [
-    { name: 'Muse Kitchen', line: 'The kitchen and the books: production, costing and the back office in Restaurant or Batch Kitchen mode, with Local Pulse, a peer-to-peer intelligence network.', price: 'List price $250/month', brand: 'muse-kitchen' },
+    { name: 'Muse Kitchen', line: 'The kitchen and the books: production, costing and the back office in Restaurant or Batch Kitchen mode, with Local Pulse, a peer-to-peer intelligence network. Comparisons open as local groups form.', price: 'List price $250/month', brand: 'muse-kitchen' },
     {
       name: 'CompTable',
       brand: 'comptable',
-      line: 'Your people: compensation, payroll cost, take-home pay and labor compliance, with Local Pulse, a peer-to-peer intelligence network.',
+      line: 'Your people: compensation, payroll cost, take-home pay and labor compliance, with Local Pulse, a peer-to-peer intelligence network. Comparisons open as local groups form.',
       price: 'Get started free',
       href: COMPTABLE_URL,
       extra: { label: 'Try the Live Demo (free sign-up)', href: `${COMPTABLE_URL}/sign-up` },
+      service: { name: 'Scenario Lab, by CompTable:', line: 'custom reports that run your payroll thousands of ways.', href: SCENARIO_LAB_HREF, logo: scenarioLab.logo },
     },
   ],
   link: { label: 'Open Ember OS', href: '/emberos' },
+  note: TEXAS_PAGE_LIVE
+    ? { text: 'The 2027 Texas minimum wage bills:', link: { label: 'read the reports on getcomptable.com', href: `${COMPTABLE_URL}/scenario-lab/texas-2027` } }
+    : undefined,
 };
 
 export const closing: ClosingContent = {

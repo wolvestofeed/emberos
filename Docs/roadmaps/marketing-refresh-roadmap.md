@@ -138,6 +138,52 @@ Draft copy:
 - [x] The title drops "regenerative, scratch kitchens" in favor of naming restaurants and batch
       kitchens.
 
+## 5. Scenario Lab and the wider Deep Dive (planned, built and pushed 2026-12-27)
+
+Scenario Lab is sold here. getcomptable.com explains it and publishes the Texas 2027 reports; that plan is Phase 8 of `Comptable/docs/roadmaps/marketing-site-roadmap.md`. Copy is Rob's; nothing below is draft copy.
+
+**Decided (Rob, 2026-12-27)**
+- **Scenario Lab is its own offer:** discovery, processing and analysis, ending in a report set for the client. Rob's own analysis time may or may not be included, so it is priced as a separate level.
+- **Pricing form:** "starting at", with a fixed quote after discovery. Never "sliding scale" on the site. The quote follows number of locations, condition of the data, number of questions, and whether Rob does the analysis. CPA firms are quoted per client roster for now.
+- **Deep Dive Diagnostic** moves from a fixed $2,500 to "starting at $2,500". It widens to the whole business: operations, marketing, menu development and more. It keeps the basic compensation model review. Scenario Lab is an add-on.
+- **Where:** Scenario Lab is national and remote. In person in the Austin metro area. In-person sessions elsewhere are arranged by contacting Rob directly.
+
+**Internal starting prices** are kept in `Admin/Docs/TODO.md`, outside this repo, because this repo is public.
+
+**Decided since (Rob, 2026-12-27)**
+- Two kinds of client: one business, on its own roster; or an organization that picks the area and the group, up to a whole state.
+- **Scenario Lab is a section on Services,** not a page of its own.
+- **By quote,** for operators and organizations. No price on the site for now.
+- Scenario Lab has its own logo, honeycomb symbol, "by CompTable". It leads on this site, because here it is a service. Files come from CompTable Phase 8, Step 1.
+
+**Steps: one build, alongside CompTable Phase 8 (Rob, 2026-12-27: all at the same time)**
+- [x] **Copy approved by Rob** (2026-12-27). Claude Doc [Scenario Lab web copy](https://claude.ai/artifact/4Wtgk2e46mZVLzY1bn19sF): Services and Home are the last section of the first tab; the other pages are the last section of the second tab.
+- [x] **Scenario Lab section on Services,** with its own anchor, `/services#scenario-lab`, where getcomptable.com sends people. This goes live before or with getcomptable.com.
+- [x] **Services** (`src/content/services.ts`): Scenario Lab as an offer; the Deep Dive's price, scope and included list; Scenario Lab as its add-on; the "What each service comes with" table; the terms. The offers are looked up by number (`offer('03')`) in this file and in `consulting-home.ts`, so a new number in the middle means updating those. *The Deep Dive row in the table reads "Starting at $2,500, two to four weeks". Scenario Lab stays out of the table and the terms: it is its own offer, by quote (Rob, 2026-12-27). It is unnumbered, after 05, so no number changed.*
+- [x] **Services header:** it says Rob works onsite with Austin owners. Add that Scenario Lab is remote, nationwide.
+- [x] **Home** (`src/content/consulting-home.ts`): Scenario Lab introduced with its logo; the pain point on wages and staffing leads to it; the How it works steps read right with the new Deep Dive. *Step 2 names each price: the Basic Diagnostic a fixed fee, the Deep Dive starting at $2,500 (Rob, 2026-12-27).*
+- [ ] **Texas 2027:** one link to the project page on getcomptable.com, once that page is live. The reports stay there. *Built on Home, under the Tool Kit, and switched off: `TEXAS_PAGE_LIVE` in `consulting-home.ts` turns it on.*
+- [ ] **CompTable page** (`src/content/comptable.ts`): proposed as a short page; waits for Rob's yes, below.
+- [x] **Ember OS page** (`src/content/ember-os.ts`): Scenario Lab in the CompTable card.
+- [x] **The Local Pulse lines** in `ember-os.ts`, `app-page.ts`, `muse-kitchen.ts`, `services.ts`, `consulting-home.ts` and `config/apps.ts`: match what getcomptable.com says. A comparison opens once ten operators like you are sharing. *Built with the line in the approved doc, "Comparisons open as local groups form." The shared closing band (`app-page.ts`) also carries it onto the CompTable and Cotyledon pages. The Ember OS headline "Local Pulse connects you with operators who are performing well" is Rob's to reword.*
+- [x] **Checks:** typecheck, lint, build, phone width, every link followed. *2026-12-27. `getcomptable.com/scenario-lab/texas-2027` is a 404 until CompTable Phase 8 is live. The Cotyledon page's Local Pulse button still points to `tbd`, as before.*
+
+**Instructions for Claude Code.** Paste into a session opened in the foodismymuse repo:
+
+> Build section 5 of `Docs/roadmaps/marketing-refresh-roadmap.md`. Read the section and `Docs/CLAUDE.md` first.
+>
+> The approved text is in the Claude Doc linked in the first step. Use it word for word; text in italics is a note to you. If you cannot open it, stop and ask me for an export. Do not write or smooth over any copy; it is in my voice. If something does not fit the page, show me and wait.
+>
+> Copy the Scenario Lab logo (`scenario-lab-horizontal-on-light.svg`) from the CompTable repo, `images/comptable/logos/`. It leads the Scenario Lab section, on the consulting look of this site. No price appears for Scenario Lab: it is "by quote". This repo is public, so no internal price goes in any file here.
+>
+> Leave the CompTable page alone until I have said yes to shortening it. Check that the links to getcomptable.com's new pages work before this goes live.
+>
+> There are uncommitted files in this repo that belong to other work (`library/README.md`, `design/business-card*`, three CompTable logo files). Do not touch or include them.
+>
+> Run typecheck, lint and build, look at each page at desktop and phone width, tick the steps, add an Update Log line to `Docs/ROADMAP.md`, and give me the localhost address. Do not commit or push until I say so, each time.
+
+**Open, Rob to decide:** whether the CompTable page is cut down.
+
 ## Order
 1. The decisions above.
 2. Muse Kitchen page (the largest gap).

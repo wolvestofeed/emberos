@@ -7,7 +7,7 @@ export const museKitchen: AppPageContent = {
   hero: {
     eyebrow: 'Ember OS · Muse Kitchen',
     headline: 'A sustainable food business operating system that feeds people, farmers, our soil and the planet.',
-    support: 'In Restaurant or Batch Kitchen mode, Ember OS runs your entire business, organizes your people and delivers sustainability reports, side by side. Local Pulse, a peer-to-peer intelligence network, sets your numbers beside kitchens like yours. All it needs beside it is your POS; keeping your accounting software is your choice.',
+    support: 'In Restaurant or Batch Kitchen mode, Ember OS runs your entire business, organizes your people and delivers sustainability reports, side by side. Local Pulse, a peer-to-peer intelligence network, sets your numbers beside kitchens like yours. Comparisons open as local groups form. All it needs beside it is your POS; keeping your accounting software is your choice.',
   },
 
   strip: {
@@ -21,7 +21,7 @@ export const museKitchen: AppPageContent = {
           { name: 'Sustainability', line: 'Live calculations based on ingredients and supplier data, full reporting suite, track direct and indirect energy, water, waste, refrigerants and supplier footprint, beside the batches that made them.' },
       { name: 'Accounting', line: 'A double-entry ledger, inventory at actual cost, and the P&L, balance sheet and cash flow statements your CPA will approve.' },
       { name: 'Sales & Clients', line: 'A CRM surface with prospects, customers, orders and the portal interfaces for each.' },
-      { name: 'Local Pulse', line: 'A peer-to-peer intelligence network. Share your locked month anonymously, see where you stand in your Local Group of kitchens like yours, and ask for a private introduction to one that has already reached your goal.' },
+      { name: 'Local Pulse', line: 'A peer-to-peer intelligence network. Share your locked month anonymously, see where you stand in your Local Group of kitchens like yours, and ask for a private introduction to one that has already reached your goal. Comparisons open as local groups form.' },
     ],
   },
 
@@ -54,7 +54,7 @@ export const museKitchen: AppPageContent = {
     featured: {
       eyebrow: 'Peer-to-peer intelligence network',
       name: 'Local Pulse',
-      line: 'Lock a month and share up to 19 production, financial and sustainability ratios, anonymously and one metric at a time, with your Local Group: kitchens of your kind and size, near you first. See the range, median and top quartile on every metric you share, and ask for a private introduction to a kitchen that has already reached your goal.',
+      line: 'Lock a month and share up to 19 production, financial and sustainability ratios, anonymously and one metric at a time, with your Local Group: kitchens of your kind and size, near you first. See the range, median and top quartile on every metric you share, and ask for a private introduction to a kitchen that has already reached your goal. Comparisons open as local groups form.',
       link: { label: 'How Local Pulse works', href: '#local-pulse' },
     },
     tiles: [
@@ -130,7 +130,7 @@ export const museKitchen: AppPageContent = {
       {
         id: 'local-pulse',
         title: 'Local Pulse for kitchens',
-        body: 'Lock a month and share up to 19 ratio metrics, anonymously and one at a time, with your Local Group: kitchens of your kind and size, near you first.',
+        body: 'Lock a month and share up to 19 ratio metrics, anonymously and one at a time, with your Local Group: kitchens of your kind and size, near you first. Comparisons open as local groups form.',
         points: [
           "The group's range, average, median and top quartile on every metric you share",
           'Production, Financial and Sustainability views',
@@ -160,7 +160,7 @@ export const museKitchen: AppPageContent = {
         modules: [
           { name: 'Dashboard', line: 'one card per section with its key figures; operators see their own view without company financials' },
           { name: 'Reports', line: '35 management reports, charts and five lenses, exported to a workbook' },
-          { name: 'Local Pulse', line: 'your locked month beside your Local Group' },
+          { name: 'Local Pulse', line: 'your locked month beside your Local Group. Comparisons open as local groups form.' },
           { name: 'Sources', line: 'the register of every source a figure cites' },
         ],
       },
